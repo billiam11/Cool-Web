@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Wars Lego MOCs - Gallery</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            width: 100%;
+            padding: 1rem 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1.5rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ffcf00; /* Lego Yellow */
+        }
+        header {
+            margin-top: 2rem;
+            padding: 0 20px;
+        }
+        header h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .gallery-item {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .gallery-item:hover {
+            transform: scale(1.02);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        .gallery-item p {
+            padding: 10px;
+            margin: 0;
+            font-size: 0.9rem;
+            color: #555;
+            background-color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="mocs.html">Star Wars MOCs</a>
+    </nav>
+    <header>
+        <h1>Fan-Built Lego Star Wars MOCs Gallery</h1>
+        <p>A collection of some of the best fan-created Star Wars MOCs and photography.</p>
+    </header>
+    <main class="gallery">
+        <!-- Belle-Ve Bricks Lightsaber MOCs -->
+        <div class="gallery-item">
+            <img src="https://media-bellevebricks.s3-accelerate.amazonaws.com/2020/05/Starkiller-Red-Comparison-e1592228434119.png" alt="Starkiller Lightsaber MOC comparison">
+            <p>Starkiller's Lightsaber Comparison</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://media-bellevebricks.s3-accelerate.amazonaws.com/2020/05/Anakin-Comparison-e1592229143415.png" alt="Anakin Lightsaber MOC comparison">
+            <p>Anakin Skywalker's Lightsaber Comparison</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://media-bellevebricks.s3-accelerate.amazonaws.com/2020/05/Vader-comparison-e1592229327134.png" alt="Vader Lightsaber MOC comparison">
+            <p>Darth Vader's Lightsaber Comparison</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://media-bellevebricks.s3-accelerate.amazonaws.com/2020/05/luke-comparison-e1592229389431.png" alt="Luke Lightsaber MOC comparison">
+            <p>Luke Skywalker's Lightsaber Comparison</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://media-bellevebricks.s3-accelerate.amazonaws.com/2020/05/ezra-comparison-e1592229466290.png" alt="Ezra Lightsaber MOC comparison">
+            <p>Ezra Bridger's Lightsaber Comparison</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://media-bellevebricks.s3-accelerate.amazonaws.com/2020/05/darksaber-rebels-comparison-e1592229523682.png" alt="Darksaber MOC comparison">
+            <p>The Darksaber Comparison</p>
+        </div>
+
+        <!-- Unsplash Lego Star Wars Photography -->
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=800&q=80" alt="Stormtrooper Lego photography">
+            <p>Lego Stormtrooper - Imperial Presence</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=800&q=80" alt="Darth Vader Lego photography">
+            <p>The Dark Lord - Lego Darth Vader</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Lego Star Wars Star Destroyer">
+            <p>Fleet Command - Imperial Star Destroyer</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80" alt="Lego Star Wars X-Wing Pilot">
+            <p>Rebel Pilot Ready for Action</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1589487391730-58f20eb2c308?auto=format&fit=crop&w=800&q=80" alt="Lego Star Wars Boba Fett">
+            <p>The Bounty Hunter - Lego Boba Fett</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?auto=format&fit=crop&w=800&q=80" alt="Lego Star Wars Yoda">
+            <p>Master Yoda - Lego Wisdom</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1559893088-c0787ebfc084?auto=format&fit=crop&w=800&q=80" alt="Lego Star Wars Scene">
+            <p>Galactic Conflict - Lego Diorama</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1608447714925-599deeb5a682?auto=format&fit=crop&w=800&q=80" alt="Lego Star Wars TIE Fighter">
+            <p>Empire Strikes Back - TIE Fighter</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1534723328310-e82dad3ee43f?auto=format&fit=crop&w=800&q=80" alt="Lego Star Wars R2-D2">
+            <p>Loyal Companion - Lego R2-D2</p>
+        </div>
+    </main>
+    <footer style="margin: 2rem 0; color: #777;">
+        &copy; 2026 Lego Star Wars Fan Page
+    </footer>
+</body>
+</html>

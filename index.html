@@ -12,14 +12,36 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: center;
             min-height: 100vh;
             text-align: center;
-            padding: 20px;
+        }
+        nav {
+            background-color: #333;
+            width: 100%;
+            padding: 1rem 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1.5rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ffcf00; /* Lego Yellow */
+        }
+        header {
+            margin-top: 2rem;
+            padding: 0 20px;
         }
         header h1 {
             color: #333;
             margin-bottom: 20px;
+        }
+        main {
+            padding: 20px;
+            max-width: 800px;
         }
         main img {
             max-width: 100%;
@@ -30,6 +52,10 @@
     </style>
 </head>
 <body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="mocs.html">Star Wars MOCs</a>
+    </nav>
     <header>
         <h1>Welcome to My Lego Page</h1>
     </header>
